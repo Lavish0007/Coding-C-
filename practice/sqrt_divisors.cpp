@@ -10,6 +10,7 @@ int main(){
     } 
     sort(v.begin(),v.end());
     for(int x:v) cout<<x<<"   ";
+    for(int x:v) cout<<x<<"  ";
 
     return 0;
 }       
