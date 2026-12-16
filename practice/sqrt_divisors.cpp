@@ -9,7 +9,7 @@ int main(){
                 v.push_back(n/i);
     } 
     sort(v.begin(),v.end());
-    for(int x:v) cout<<x<<"";
+    for(int x:v) cout<<x<<" space ";
 
     return 0;
 }       
